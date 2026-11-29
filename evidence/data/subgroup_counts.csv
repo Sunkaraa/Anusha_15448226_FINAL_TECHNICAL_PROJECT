@@ -1,0 +1,41 @@
+split,dimension,group,n
+working_pool,EDU_GROUP,Below high school,13231
+working_pool,EDU_GROUP,High school / GED,36257
+working_pool,EDU_GROUP,Some college / associate,40917
+working_pool,EDU_GROUP,Bachelor's,36262
+working_pool,EDU_GROUP,Postgraduate / professional,23333
+working_pool,INCOME_GROUP,Q1,31751
+working_pool,INCOME_GROUP,Q2,29991
+working_pool,INCOME_GROUP,Q3,31314
+working_pool,INCOME_GROUP,Q4,26415
+working_pool,INCOME_GROUP,Q5,30529
+member,EDU_GROUP,Below high school,4351
+member,EDU_GROUP,High school / GED,12108
+member,EDU_GROUP,Some college / associate,13624
+member,EDU_GROUP,Bachelor's,12057
+member,EDU_GROUP,Postgraduate / professional,7860
+member,INCOME_GROUP,Q1,10634
+member,INCOME_GROUP,Q2,10075
+member,INCOME_GROUP,Q3,10319
+member,INCOME_GROUP,Q4,8708
+member,INCOME_GROUP,Q5,10264
+nonmember,EDU_GROUP,Below high school,4500
+nonmember,EDU_GROUP,High school / GED,12032
+nonmember,EDU_GROUP,Some college / associate,13596
+nonmember,EDU_GROUP,Bachelor's,12184
+nonmember,EDU_GROUP,Postgraduate / professional,7688
+nonmember,INCOME_GROUP,Q1,10616
+nonmember,INCOME_GROUP,Q2,9976
+nonmember,INCOME_GROUP,Q3,10413
+nonmember,INCOME_GROUP,Q4,8835
+nonmember,INCOME_GROUP,Q5,10160
+holdout,EDU_GROUP,Below high school,4380
+holdout,EDU_GROUP,High school / GED,12117
+holdout,EDU_GROUP,Some college / associate,13697
+holdout,EDU_GROUP,Bachelor's,12021
+holdout,EDU_GROUP,Postgraduate / professional,7785
+holdout,INCOME_GROUP,Q1,10501
+holdout,INCOME_GROUP,Q2,9940
+holdout,INCOME_GROUP,Q3,10582
+holdout,INCOME_GROUP,Q4,8872
+holdout,INCOME_GROUP,Q5,10105

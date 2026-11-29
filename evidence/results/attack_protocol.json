@@ -1,0 +1,11 @@
+{
+  "attack_definition": "Release-only nearest-synthetic-record distance membership inference audit using fixed mixed-type distance representation; lower target-to-synthetic distance implies higher membership score.",
+  "attack_name": "DMIA-NN",
+  "distance": "Euclidean over numeric min-max [0,1] and categorical one-hot blocks scaled by 1/sqrt(2), making a categorical mismatch contribute squared distance 1",
+  "overall_n_per_class": 5000,
+  "subgroup_target_pools": [
+    {"dimension":"EDU_GROUP","groups":["Below high school","High school / GED","Some college / associate","Bachelor's","Postgraduate / professional"],"n_per_group_per_class":1000,"total_targets":10000},
+    {"dimension":"INCOME_GROUP","groups":["Q1","Q2","Q3","Q4","Q5"],"n_per_group_per_class":1000,"total_targets":10000}
+  ],
+  "targets_fixed_across_models_and_seeds": true
+}

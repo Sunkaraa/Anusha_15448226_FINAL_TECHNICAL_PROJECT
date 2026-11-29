@@ -1,0 +1,2 @@
+comparison,metric,auc_diff_CTGAN_minus_TVAE,p_permutation
+CTGAN_vs_TVAE,overall_mean_seed_score_AUC,-0.006314880000000023,0.19080919080919082

@@ -1,0 +1,15 @@
+{
+  "education_groups": {
+    "Bachelor's": "SCHL 21",
+    "Below high school": "SCHL 01-15",
+    "High school / GED": "SCHL 16-17",
+    "Postgraduate / professional": "SCHL 22-24",
+    "Some college / associate": "SCHL 18-20"
+  },
+  "income_variable": "PINCP_adjusted_2024_dollars",
+  "income_weighted_median": 47716.75,
+  "income_weighted_quintile_cuts": [12487.58,36549.0,60915.0,97464.0],
+  "threshold_source": "01_real_working_pool.csv",
+  "thresholds_frozen_before_synthesis": true,
+  "weight_variable": "PWGTP"
+}

@@ -1,0 +1,18 @@
+{
+  "config_sha256": "66aecdcbe60845fe1d83e8b3fd34272ed3b412d8b74da229938d8d1f75c6040b",
+  "git_commit": null,
+  "gpu": "Tesla T4",
+  "machine": "x86_64",
+  "member_train_sha256": "67fd0d7f029410f1c1dcf1ee414779efe55411df25ddecb8747ec173944784c8",
+  "packages": {
+    "PyYAML": "6.0.3","joblib": "1.6.0","matplotlib": "3.10.0","numpy": "2.4.6","pandas": "2.2.3",
+    "requests": "2.32.4","scikit-learn": "1.6.1","scipy": "1.16.3","sdmetrics": "0.33.0",
+    "sdv": "1.38.2","torch": "2.14.1+cu130","xgboost": "3.4.1"
+  },
+  "platform": "Linux-6.6.159+-x86_64-with-glibc2.39",
+  "processor": "x86_64",
+  "python": "3.13.16 (main, Oct  1 2026, 15:40:24) [GCC 13.3.0]",
+  "python_executable": "/usr/bin/python3",
+  "torch_cuda_available": true,
+  "torch_cuda_version": "13.0"
+}
