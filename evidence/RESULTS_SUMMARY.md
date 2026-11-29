@@ -1,6 +1,6 @@
 # Validated Real-Run Results — Compact Reference
 
-The following values come from the completed real 2024 ACS experiment included in `evidence/`. They are supplied as reference evidence, not as substitutes for rerunning the pipeline.
+The values below come from the completed real 2024 ACS experiment. Public-repository evidence uses portable paths; numerical results and recorded scientific hashes are unchanged.
 
 - Source ZIP observed SHA-256: `afdc6d90c6e2f0bab365ed32d95ba4c4d8ac651162f46ac7861295b2dc469894`
 - Source rows scanned: 3,422,888
@@ -17,4 +17,4 @@ The following values come from the completed real 2024 ACS experiment included i
 - CTGAN Q1 vs Q2 AUC difference: -0.056330; 95% CI [-0.094856, -0.020516]; Holm-adjusted p = 0.019980
 - Final validation: PASS with zero recorded failures.
 
-For exact values and full tables, use the CSV/JSON files in `evidence/results/`.
+Full raw run outputs can be regenerated with `python run_all.py --download`.
