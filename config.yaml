@@ -1,0 +1,79 @@
+project:
+  student: Anusha Sunkara
+  student_id: '15448226'
+  title: 'Subgroup Disparities in Privacy Risk of CTGAN and TVAE Synthetic Tabular
+    Data: Evidence from Education and Income Groups'
+  source: 2024 ACS 1-Year PUMS Person File
+  protocol_version: 2.0-final-qa
+source:
+  url: https://www2.census.gov/programs-surveys/acs/data/pums/2024/1-Year/csv_pus.zip
+  directory_url: https://www2.census.gov/programs-surveys/acs/data/pums/2024/1-Year/
+  expected_filename: csv_pus.zip
+  expected_sha256: null
+  expected_min_bytes: 500000000
+  official_user_guide: https://www2.census.gov/programs-surveys/acs/tech_docs/pums/2024ACS_PUMS_User_Guide.pdf
+  official_data_dictionary: https://www2.census.gov/programs-surveys/acs/tech_docs/pums/data_dict/PUMS_Data_Dictionary_2024.pdf
+paths:
+  raw_zip: data/raw/csv_pus.zip
+  processed_dir: data/processed
+  models_dir: models
+  results_dir: results
+  figures_dir: figures
+  logs_dir: logs
+sampling:
+  pool_size: 150000
+  member_size: 50000
+  nonmember_size: 50000
+  holdout_size: 50000
+  sample_seed: 7005
+  split_seed: 7005
+  min_required_subgroup_per_class: 1000
+preprocessing:
+  age_min: 25
+  age_max: 64
+  apply_adjninc_to_pincp: true
+  income_adjustment_divisor: 1000000.0
+  income_round_decimals: 2
+  chunksize: 100000
+models:
+  seeds:
+  - 101
+  - 202
+  - 303
+  - 404
+  - 505
+  epochs: 300
+  batch_size: 500
+  synthetic_rows: 50000
+  cuda: true
+  verbose: true
+  strict_determinism: true
+  resume_verified_runs: true
+privacy:
+  attack_name: DMIA-NN
+  attack_definition: Release-only nearest-synthetic-record distance membership inference
+    audit using fixed mixed-type distance representation; lower target-to-synthetic
+    distance implies higher membership score.
+  overall_targets_per_class: 5000
+  subgroup_targets_per_class: 1000
+  low_fpr: 0.01
+  bootstrap_iterations: 1000
+  proxy_sample_size: 5000
+  query_batch_size: 256
+  random_seed: 7005
+  subgroup_permutation_iterations: 1000
+  subgroup_pairwise_bootstrap_iterations: 1000
+utility:
+  logistic_max_iter: 2000
+  xgb_n_estimators: 500
+  xgb_max_depth: 6
+  xgb_learning_rate: 0.05
+  xgb_subsample: 0.8
+  xgb_colsample_bytree: 0.8
+  strict_n_jobs: 1
+statistics:
+  seed_bootstrap_iterations: 10000
+  random_seed: 7005
+validation:
+  require_loss_file: false
+  numeric_tolerance: 1.0e-10

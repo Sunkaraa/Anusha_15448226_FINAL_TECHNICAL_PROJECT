@@ -1,0 +1,36 @@
+# Raw and generated data
+/data/raw/*
+!/data/raw/README.txt
+/data/processed/*
+
+# Trained models and large generated releases
+/models/*
+!/models/README.txt
+
+# Generated results and figures from a fresh run
+/results/*
+/figures/*
+
+# Runtime logs and generated delivery archives
+/logs/*
+!/logs/README.txt
+/deliverables/*
+
+# Python environments and caches
+__pycache__/
+*.py[cod]
+.ipynb_checkpoints/
+.venv/
+venv/
+
+# OS / editor clutter
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
+
+# Credentials and local environment files
+.env
+.env.*
+*.pem
+*.key
