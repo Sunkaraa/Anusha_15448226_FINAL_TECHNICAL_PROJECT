@@ -349,7 +349,7 @@ results/validation_report.json
 
 The run is accepted only when the validator reports `PASS = true` and zero failures.
 
-A compact copy of the already completed real-run evidence is retained under [`evidence/results/`](evidence/results/).
+A compact, portable copy of the already completed real-run evidence is retained under [`evidence/`](evidence/). Key public audit files include [`evidence/data/preprocessing_summary.json`](evidence/data/preprocessing_summary.json), [`evidence/results/training_run_manifest_public.csv`](evidence/results/training_run_manifest_public.csv), and [`evidence/results/validation_summary.json`](evidence/results/validation_summary.json).
 
 ## Limitations
 
