@@ -1,0 +1,26 @@
+FINAL CLEAN PACKAGE CONTENTS
+
+Included:
+- Executable source code (`src/`)
+- Configuration and dependencies
+- Clean Colab notebook with no saved outputs or session metadata
+- Core unit test
+- Technical methods/data provenance/QA documentation
+- Curated validated real-run result tables, figures and validation report
+- Lightweight evidence-pack script
+- Run instructions
+
+Removed as unnecessary or too large:
+- Raw ACS PUMS ZIP
+- Real 150k pool and 50k split CSVs
+- Trained CTGAN/TVAE binary models
+- Ten 50k synthetic CSV releases
+- Raw target-level privacy score matrix
+- Raw holdout prediction matrix
+- Long epoch-by-epoch loss tables
+- Mock/smoke-test dataset generator
+- Temporary QA status files and duplicate manifests
+- .gitkeep files, __pycache__, checkpoints, .DS_Store and other OS/editor clutter
+- Notebook execution outputs, execution counts, cell/session identifiers and Colab provenance metadata
+
+Scientific provenance records such as preprocessing, environment, training and validation manifests are intentionally retained because they are part of reproducibility and audit evidence.
