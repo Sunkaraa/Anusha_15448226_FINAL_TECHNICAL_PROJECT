@@ -1,0 +1,36 @@
+name: QA
+
+on:
+  push:
+    branches: [main]
+  pull_request:
+    branches: [main]
+
+permissions:
+  contents: read
+
+jobs:
+  core-tests:
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    steps:
+      - name: Checkout repository
+        uses: actions/checkout@v4
+
+      - name: Set up Python
+        uses: actions/setup-python@v5
+        with:
+          python-version: '3.11'
+
+      - name: Install lightweight QA dependencies
+        run: |
+          python -m pip install --upgrade pip
+          pip install "numpy>=1.26,<3" "pandas==2.2.3" "PyYAML>=6.0"
+
+      - name: Compile source
+        run: |
+          python -m py_compile run_all.py make_evidence_pack.py src/*.py tests/*.py
+
+      - name: Run core deterministic tests
+        run: |
+          python tests/test_core.py
