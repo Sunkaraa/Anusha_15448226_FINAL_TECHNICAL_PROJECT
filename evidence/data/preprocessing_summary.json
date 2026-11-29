@@ -1,0 +1,28 @@
+{
+  "adjninc_values_observed": [1015250],
+  "data_quality_sha256": "c9adcc84f113d147b1a898261b2f8a0ceef9f9d2fefdf797b90031889a291a18",
+  "eligible_rows_seen": 1687605,
+  "files": {
+    "holdout": {"bytes": 3431836, "path": "data/processed/04_utility_holdout.csv", "sha256": "033748c6837cf8f8c5bf453f5761748f92cea503f8dcd3457dc8055c19a88056"},
+    "member": {"bytes": 3431425, "path": "data/processed/02_member_train.csv", "sha256": "67fd0d7f029410f1c1dcf1ee414779efe55411df25ddecb8747ec173944784c8"},
+    "nonmember": {"bytes": 3428159, "path": "data/processed/03_nonmember_audit.csv", "sha256": "b81081ced0fbcdc15415779cd0cfa1d2bf165a2cf8863c4f5fc2caded9f2c515"},
+    "working_pool": {"bytes": 10291266, "path": "data/processed/01_real_working_pool.csv", "sha256": "4729e8395805f28ed43c64fdf466a95b0221be3f47435a3de169056b638ff448"}
+  },
+  "pincp_adjustment": "PINCP_adjusted = PINCP_raw * (ADJINC / 1,000,000)",
+  "pincp_adjustment_applied": true,
+  "raw_zip_bytes": 602847146,
+  "raw_zip_sha256": "afdc6d90c6e2f0bab365ed32d95ba4c4d8ac651162f46ac7861295b2dc469894",
+  "sample_seed": 7005,
+  "selected_pool_rows": 150000,
+  "source_rows_scanned": 3422888,
+  "split_seed": 7005,
+  "thresholds": {
+    "education_groups": {"Bachelor's": "SCHL 21", "Below high school": "SCHL 01-15", "High school / GED": "SCHL 16-17", "Postgraduate / professional": "SCHL 22-24", "Some college / associate": "SCHL 18-20"},
+    "income_variable": "PINCP_adjusted_2024_dollars",
+    "income_weighted_median": 47716.75,
+    "income_weighted_quintile_cuts": [12487.58, 36549.0, 60915.0, 97464.0],
+    "threshold_source": "01_real_working_pool.csv",
+    "thresholds_frozen_before_synthesis": true,
+    "weight_variable": "PWGTP"
+  }
+}
